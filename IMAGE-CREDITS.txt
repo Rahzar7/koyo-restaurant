@@ -1,0 +1,114 @@
+KŌYŌ – IMAGE CREDITS
+====================
+
+Project: KŌYŌ Japanese Fine Dining (fictional portfolio website)
+Last checked: 23 December 2026
+
+IMPORTANT
+---------
+Keep this file with the project so the image sources and license information
+stay documented. The source pages below identified the selected images during
+our search. Before publishing, compare each downloaded local file with its
+linked source page to make sure the file is the same image.
+
+GALLERY IMAGES
+--------------
+
+1) Local file: images/gallery-interior.jpg
+   Photographer: Anton
+   Platform: Pexels
+   Image page:
+   https://www.pexels.com/photo/black-and-white-photo-of-empty-restaurant-interior-16624849/
+   Page description: Dark interior with a vertical neon sign using Asian script
+   and hanging lanterns. Pexels page marks the image as free to use.
+
+2) Local file: images/gallery-omakase-interior.jpg
+   Photographer: Mariya Eskina
+   Platform: Pexels
+   Image page:
+   https://www.pexels.com/photo/cozy-japanese-restaurant-interior-with-wooden-booths-34269066/
+   Page description: Japanese restaurant interior with warm lighting and
+   wooden booths. Pexels page marks the image as free to use.
+
+3) Local file: images/gallery-chef.jpg
+   Photographer: Ivan S
+   Platform: Pexels
+   Candidate source page – compare with the downloaded file:
+   https://www.pexels.com/photo/chef-preparing-sushi-8951048/
+   Page description: Chef carefully preparing sushi. Pexels page marks the
+   image as free to use.
+   NOTE: Pexels has several similar sushi-chef photos by Ivan S. Confirm that
+   this exact page matches the file saved as gallery-chef.jpg.
+
+4) Local file: images/gallery-omakase.jpg
+   Photographer: Airam Dato-on
+   Platform: Pexels
+   Image page:
+   https://www.pexels.com/photo/exquisite-nigiri-sushi-on-elegant-plate-33712148/
+   Page description: Nigiri sushi on a black plate with a dark background.
+   Pexels page marks the image as free to use.
+
+MENU IMAGES
+------------
+
+5) Local file: images/yuzu-hamachi1.jpg
+   Photographer/credit: The Unsplash page does not clearly show a named
+   photographer in the page information retrieved. Its description mentions
+   blog.chefitt.com as a credit reference.
+   Platform: Unsplash
+   Image page:
+   https://unsplash.com/photos/delicate-raw-fish-slices-in-a-vibrant-sauce-4W1j-uqMYsA
+   Page description: Hamachi yellowtail sashimi with citrus ponzu and garnish.
+   The page labels it as free to use under the Unsplash License.
+
+6) Local file: images/miso-black-cod1.jpg
+   Photographer: Nadin Sh
+   Platform: Pexels
+   Image page:
+   https://www.pexels.com/photo/gourmet-cod-with-mushrooms-and-peas-38995738/
+   Page description: Plated cod fillet with peas and mushrooms. Pexels page
+   marks the image as free to use.
+   NOTE: The photo is a cod dish; the source does not establish that it is
+   specifically miso-marinated black cod. Treat it as illustrative imagery.
+
+7) Local file: images/matcha-parfait1.jpg
+   Photographer: Chinh Le Duc
+   Platform: Unsplash
+   Image page:
+   https://unsplash.com/photos/ice-cream-on-drinking-glass-beside-purple-flowers-xWAAKU3rye0
+   Page title/description: Matcha tiramisu in a glass. The page labels it as
+   free to use under the Unsplash License.
+   NOTE: The image shows matcha tiramisu, not necessarily the exact parfait
+   described in the fictional menu.
+
+LICENSES – OFFICIAL PLATFORM TERMS
+----------------------------------
+
+Pexels License:
+https://www.pexels.com/license/
+Pexels states that its photos and videos can be used for free, including on
+websites and for commercial purposes. Attribution is not required, but is
+appreciated. Restrictions still apply (for example, do not imply endorsement
+by people or brands shown, and do not resell/distribute unaltered stock files
+as standalone content).
+
+Unsplash License:
+https://unsplash.com/license
+Unsplash permits free use for commercial and non-commercial purposes without
+permission or attribution. It does not permit selling unmodified images or
+compiling images to create a competing image service. Depicted trademarks,
+people, artworks, or other third-party rights may require separate permission.
+
+PUBLISHING CHECKLIST
+--------------------
+
+[ ] Compare every local image file with its linked original source page.
+[ ] Confirm gallery-chef.jpg matches the exact Ivan S source page above.
+[ ] Keep this credits file in the project folder.
+[ ] Do not suggest that the photographed restaurant, chef, or food is part of
+    the fictional KŌYŌ business.
+[ ] Keep the website disclaimer stating that KŌYŌ is a fictional portfolio
+    project and that no real reservations are accepted.
+
+Attribution is not generally required by the Pexels or Unsplash licenses, but
+this record is kept as good practice and for traceability.
