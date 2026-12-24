@@ -14,31 +14,23 @@ linked source page to make sure the file is the same image.
 GALLERY IMAGES
 --------------
 
-1) Local file: images/gallery-interior.jpg
-   Photographer: Anton
-   Platform: Pexels
-   Image page:
-   https://www.pexels.com/photo/black-and-white-photo-of-empty-restaurant-interior-16624849/
-   Page description: Dark interior with a vertical neon sign using Asian script
-   and hanging lanterns. Pexels page marks the image as free to use.
+1) HERO IMAGE
+File: images/hero.jpg
+Photographer: 大狮 陈
+Source: Pexels
+URL: https://www.pexels.com/photo/luxurious-modern-restaurant-interior-with-ambient-lighting-39268201/
 
-2) Local file: images/gallery-omakase-interior.jpg
-   Photographer: Mariya Eskina
-   Platform: Pexels
-   Image page:
-   https://www.pexels.com/photo/cozy-japanese-restaurant-interior-with-wooden-booths-34269066/
-   Page description: Japanese restaurant interior with warm lighting and
-   wooden booths. Pexels page marks the image as free to use.
+2) THE SPACE
+File: images/gallery-interior.jpg
+Photographer: BI ravencrow
+Source: Pexels
+URL: https://www.pexels.com/photo/cozy-indoor-dining-area-in-japanese-restaurant-33327454/
 
-3) Local file: images/gallery-chef.jpg
-   Photographer: Ivan S
-   Platform: Pexels
-   Candidate source page – compare with the downloaded file:
-   https://www.pexels.com/photo/chef-preparing-sushi-8951048/
-   Page description: Chef carefully preparing sushi. Pexels page marks the
-   image as free to use.
-   NOTE: Pexels has several similar sushi-chef photos by Ivan S. Confirm that
-   this exact page matches the file saved as gallery-chef.jpg.
+3) THE ATMOSPHERE
+File: images/gallery-omakase-interior.jpg
+Photographer: Szymon Shields
+Source: Pexels
+URL: https://www.pexels.com/photo/cozy-candlelit-restaurant-in-tokyo-at-night-36092417/
 
 4) Local file: images/gallery-omakase.jpg
    Photographer: Airam Dato-on
